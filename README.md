@@ -8,5 +8,5 @@ sympy 1.14.0<br>
 matplotlib 3.11.1<br>
 seaborn 0.13.2<br>
 
-The 50 hectare forest plot data fom BCI was used and is publicly available at:<br>  
+The 50 hectare forest plot data fom BCI was used and is publicly available at:<br>
 Condit R., Perez, R., Aguilar, S., Lao, S., Foster, R., Hubbell, S.P. 2019. Complete data from the Barro Colorado 50-ha plot: 423617 trees, 35 years, 2019 version.   https://doi.org/10.15146/5xcp-0d46
